@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Datta",
+    "course": "BTech",
+    "marks": 85,
+    "city": "Hyderabad"
+  },
+  {
+    "name": "shimani",
+    "course": "BTech",
+    "marks": 90,
+    "city": "Warangal"
+  },
+  {
+    "name": "sachin",
+    "course": "BTech",
+    "marks": 78,
+    "city": "Karimnagar"
+  },
+  {
+    "name": "sai",
+    "course": "BTech",
+    "marks": 92,
+    "city": "Nizamabad"
+  },
+  {
+    "name": "siddu",
+    "course": "BTech",
+    "marks": 88,
+    "city": "Khammam"
+  }
+]
